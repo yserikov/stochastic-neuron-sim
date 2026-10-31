@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250">
+  <title>Моменты спайков и межспайковые интервалы</title>
+  <desc>Три спайка отмечены на временной оси в моменты t₁, t₂ и t₃. Двусторонние стрелки показывают интервалы ISI₁ = t₂ − t₁ и ISI₂ = t₃ − t₂. Расстояния условные.</desc>
+  <rect width="900" height="250" fill="white"/>
+  <g fill="none" stroke="#222" stroke-width="2">
+    <path d="M 55,160 H 845 M 833,153 L 845,160 L 833,167"/>
+    <path d="M 120,160 V 108 M 340,160 V 108 M 710,160 V 108" stroke-width="3"/>
+    <path d="M 120,98 V 66 M 340,98 V 66 M 710,98 V 66" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+    <path d="M 124,76 H 336 M 133,70 L 124,76 L 133,82 M 327,70 L 336,76 L 327,82"/>
+    <path d="M 344,76 H 706 M 353,70 L 344,76 L 353,82 M 697,70 L 706,76 L 697,82"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, serif" font-size="25" text-anchor="middle">
+    <text x="230" y="48">ISI₁ = t₂ − t₁</text>
+    <text x="525" y="48">ISI₂ = t₃ − t₂</text>
+    <text x="120" y="194" font-style="italic">t₁</text>
+    <text x="340" y="194" font-style="italic">t₂</text>
+    <text x="710" y="194" font-style="italic">t₃</text>
+    <text x="844" y="194" text-anchor="end">Время t</text>
+  </g>
+</svg>

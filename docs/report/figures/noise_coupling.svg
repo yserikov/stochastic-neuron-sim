@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460">
+  <title>Согласование шумовых приращений на разных сетках</title>
+  <desc>На мелкой сетке показаны шесть интервалов длиной δ, на крупной — два интервала длиной h = 3δ с общими границами. Первое крупное приращение равно сумме мелких приращений с номерами 0, 1, 2, второе — сумме приращений 3, 4, 5. Приращения складываются со своими знаками.</desc>
+  <rect width="1100" height="460" fill="white"/>
+  <rect x="300" y="45" width="360" height="290" fill="#f1f1f1"/>
+  <rect x="660" y="45" width="360" height="290" fill="#fafafa"/>
+  <g fill="none" stroke="#888" stroke-width="1" stroke-dasharray="5 5">
+    <path d="M 300,45 V 335 M 660,45 V 335 M 1020,45 V 335"/>
+  </g>
+  <g fill="none" stroke="#222" stroke-width="2">
+    <path d="M 285,130 H 1055 M 1044,124 L 1055,130 L 1044,136"/>
+    <path d="M 300,122 V 138 M 420,122 V 138 M 540,122 V 138 M 660,122 V 138 M 780,122 V 138 M 900,122 V 138 M 1020,122 V 138"/>
+    <path d="M 304,99 H 416 M 314,94 L 304,99 L 314,104 M 406,94 L 416,99 L 406,104"/>
+    <path d="M 424,99 H 536 M 434,94 L 424,99 L 434,104 M 526,94 L 536,99 L 526,104"/>
+    <path d="M 544,99 H 656 M 554,94 L 544,99 L 554,104 M 646,94 L 656,99 L 646,104"/>
+    <path d="M 664,99 H 776 M 674,94 L 664,99 L 674,104 M 766,94 L 776,99 L 766,104"/>
+    <path d="M 784,99 H 896 M 794,94 L 784,99 L 794,104 M 886,94 L 896,99 L 886,104"/>
+    <path d="M 904,99 H 1016 M 914,94 L 904,99 L 914,104 M 1006,94 L 1016,99 L 1006,104"/>
+    <path d="M 480,180 V 219 M 474,208 L 480,219 L 486,208 M 840,180 V 219 M 834,208 L 840,219 L 846,208"/>
+    <path d="M 285,285 H 1055 M 1044,279 L 1055,285 L 1044,291"/>
+    <path d="M 300,277 V 293 M 660,277 V 293 M 1020,277 V 293"/>
+    <path d="M 304,255 H 656 M 314,249 L 304,255 L 314,261 M 646,249 L 656,255 L 646,261"/>
+    <path d="M 664,255 H 1016 M 674,249 L 664,255 L 674,261 M 1006,249 L 1016,255 L 1006,261"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, serif" font-size="25" text-anchor="middle">
+    <text x="25" y="115" text-anchor="start">Мелкая сетка</text>
+    <text x="25" y="146" text-anchor="start">Шаг δ</text>
+    <text x="25" y="270" text-anchor="start">Крупная сетка</text>
+    <text x="25" y="301" text-anchor="start">Шаг h = 3δ</text>
+    <g font-size="23">
+      <text x="348" y="80">ΔW₀</text><text x="373" y="70" text-anchor="start" font-size="16">(δ)</text>
+      <text x="468" y="80">ΔW₁</text><text x="493" y="70" text-anchor="start" font-size="16">(δ)</text>
+      <text x="588" y="80">ΔW₂</text><text x="613" y="70" text-anchor="start" font-size="16">(δ)</text>
+      <text x="708" y="80">ΔW₃</text><text x="733" y="70" text-anchor="start" font-size="16">(δ)</text>
+      <text x="828" y="80">ΔW₄</text><text x="853" y="70" text-anchor="start" font-size="16">(δ)</text>
+      <text x="948" y="80">ΔW₅</text><text x="973" y="70" text-anchor="start" font-size="16">(δ)</text>
+      <text x="300" y="163">0</text><text x="420" y="163">δ</text><text x="540" y="163">2δ</text>
+      <text x="660" y="163">3δ</text><text x="780" y="163">4δ</text><text x="900" y="163">5δ</text><text x="1020" y="163">6δ</text>
+      <text x="468" y="244">ΔW₀</text><text x="493" y="234" text-anchor="start" font-size="16">(h)</text>
+      <text x="828" y="244">ΔW₁</text><text x="853" y="234" text-anchor="start" font-size="16">(h)</text>
+      <text x="300" y="319">0</text><text x="660" y="319">h</text><text x="1020" y="319">2h</text>
+    </g>
+    <text x="550" y="375">Три мелких приращения складываются в одно крупное</text>
+    <g font-size="28" text-anchor="start">
+      <text x="312" y="421">ΔW₀</text><text x="373" y="409" font-size="19">(h)</text>
+      <text x="411" y="421">=</text>
+      <text x="447" y="421">ΔW₀</text><text x="508" y="409" font-size="19">(δ)</text>
+      <text x="546" y="421">+</text>
+      <text x="582" y="421">ΔW₁</text><text x="643" y="409" font-size="19">(δ)</text>
+      <text x="681" y="421">+</text>
+      <text x="717" y="421">ΔW₂</text><text x="778" y="409" font-size="19">(δ)</text>
+    </g>
+  </g>
+</svg>

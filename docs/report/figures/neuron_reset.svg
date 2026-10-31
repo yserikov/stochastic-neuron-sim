@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550">
+  <title>Непрерывная динамика и сброс состояния нейрона</title>
+  <desc>Переменные v и u изменяются по уравнениям модели. Если v меньше 30 мВ, динамика продолжается. При v не менее 30 мВ регистрируется спайк, выполняется сброс v в c и увеличение u на d, затем динамика продолжается из нового состояния.</desc>
+  <rect width="900" height="550" fill="white"/>
+  <g fill="white" stroke="#222" stroke-width="2">
+    <rect x="270" y="30" width="360" height="100"/>
+    <path d="M 450,155 L 590,230 L 450,305 L 310,230 Z"/>
+    <rect x="300" y="350" width="300" height="70"/>
+    <rect x="300" y="460" width="300" height="65"/>
+  </g>
+  <g fill="none" stroke="#222" stroke-width="2">
+    <path d="M 450,130 V 155 M 444,144 L 450,155 L 456,144"/>
+    <path d="M 450,305 V 350 M 444,339 L 450,350 L 456,339"/>
+    <path d="M 450,420 V 460 M 444,449 L 450,460 L 456,449"/>
+    <path d="M 310,230 H 120 V 80 H 270 M 259,74 L 270,80 L 259,86"/>
+    <path d="M 600,492 H 780 V 80 H 630 M 641,74 L 630,80 L 641,86"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, serif" font-size="25" text-anchor="middle">
+    <text x="450" y="70">Непрерывная динамика</text>
+    <text x="450" y="105">Изменение v и u</text>
+    <text x="450" y="238">v ≥ 30 мВ?</text>
+    <text x="450" y="394">Регистрация спайка</text>
+    <text x="450" y="501">v ← c, u ← u + d</text>
+    <text x="475" y="335" font-size="23">Да</text>
+    <text x="220" y="214" font-size="23">Нет</text>
+    <text transform="translate(752 285) rotate(-90)" font-size="23">Продолжение динамики</text>
+  </g>
+</svg>

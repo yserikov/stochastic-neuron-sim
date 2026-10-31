@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610">
+  <title>Архитектура программного симулятора</title>
+  <desc>Интерфейс cli.py выбирает одиночный расчёт или серию. SimulationConfig и experiments.py задают настройки и организуют запуски. Интегратор simulation.py использует модель model.py и случайные приращения; модуль noise.py согласует приращения в сериях. Траектория и времена спайков поступают в metrics.py, export.py и visualization.py. Вычисленные показатели также передаются для экспорта.</desc>
+  <rect width="1000" height="610" fill="white"/>
+  <g fill="white" stroke="#222" stroke-width="2">
+    <rect x="290" y="20" width="420" height="75"/>
+    <rect x="290" y="130" width="420" height="100"/>
+    <rect x="30" y="300" width="270" height="100"/>
+    <rect x="365" y="300" width="270" height="100"/>
+    <rect x="700" y="300" width="270" height="100"/>
+    <rect x="30" y="480" width="270" height="105"/>
+    <rect x="365" y="480" width="270" height="105"/>
+    <rect x="700" y="480" width="270" height="105"/>
+  </g>
+  <g fill="none" stroke="#222" stroke-width="2">
+    <path d="M 500,95 V 130 M 494,119 L 500,130 L 506,119"/>
+    <path d="M 500,230 V 300 M 494,289 L 500,300 L 506,289"/>
+    <path d="M 300,350 H 365 M 354,344 L 365,350 L 354,356"/>
+    <path d="M 700,350 H 635 M 646,344 L 635,350 L 646,356"/>
+    <path d="M 500,400 V 480 M 494,469 L 500,480 L 506,469"/>
+    <path d="M 165,480 V 440 H 835 V 480 M 159,469 L 165,480 L 171,469 M 829,469 L 835,480 L 841,469"/>
+    <path d="M 300,532 H 365 M 354,526 L 365,532 L 354,538"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, serif" font-size="24" text-anchor="middle">
+    <text x="500" y="50">Интерфейс командной строки</text>
+    <text x="500" y="79" font-size="21">cli.py</text>
+    <text x="500" y="160" font-size="23">Настройки и организация запусков</text>
+    <text x="500" y="190" font-size="20">SimulationConfig; experiments.py</text>
+    <text x="500" y="217" font-size="21">Одиночный расчёт или серия</text>
+    <text x="165" y="329">Модель нейрона</text>
+    <text x="165" y="359" font-size="21">model.py</text>
+    <text x="165" y="387" font-size="20">Параметры и уравнения</text>
+    <text x="500" y="329">Интегратор</text>
+    <text x="500" y="359" font-size="21">simulation.py</text>
+    <text x="500" y="387" font-size="20">Шаги, спайки и сброс</text>
+    <text x="835" y="329">Шумовые приращения</text>
+    <text x="835" y="359" font-size="21">noise.py / генератор</text>
+    <text x="835" y="387" font-size="20">Согласование / генерация</text>
+    <text x="508" y="426" text-anchor="start" font-size="20">Траектория и времена спайков</text>
+    <text x="165" y="511">Показатели активности</text>
+    <text x="165" y="541" font-size="21">metrics.py</text>
+    <text x="165" y="570" font-size="20">Ошибки и статистика</text>
+    <text x="500" y="511">Экспорт результатов</text>
+    <text x="500" y="541" font-size="21">export.py</text>
+    <text x="500" y="570" font-size="20">CSV и JSON</text>
+    <text x="835" y="511">Визуализация</text>
+    <text x="835" y="541" font-size="21">visualization.py</text>
+    <text x="835" y="570" font-size="20">Графики при --plot</text>
+  </g>
+</svg>
