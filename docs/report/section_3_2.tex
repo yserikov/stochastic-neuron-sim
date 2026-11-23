@@ -1,6 +1,8 @@
 \section{Влияние интенсивности шума на спайковую активность}
 \label{sec:noise_influence_spiking_activity}
 
+\subsection{Влияние шума на число спайков и межспайковые интервалы}
+
 Для оценки влияния шума сопоставлены результаты метода Эйлера--Маруямы на шаге $0{,}05$ мс при амплитудах $\sigma=0$, $1$ и $3$ мВ/$\sqrt{\text{мс}}$. Фиксация метода и шага позволяет сравнивать уровни случайного воздействия при одинаковых параметрах численного решения. Для каждого режима использованы десять повторов с seed от $100$ до $109$. Основные характеристики приведены в таблице~\ref{tab:noise_activity_statistics}.
 
 \begin{table}[htbp]
@@ -43,7 +45,7 @@ SD обозначает выборочное стандартное отклон
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.92\textwidth]{figures/noise_spike_count.png}
+    \includegraphics[width=0.92\textwidth]{fig/noise_spike_count.png}
     \caption{Среднее число спайков и выборочное стандартное отклонение по десяти повторам. Метод Эйлера--Маруямы, шаг $0{,}05$ мс. Масштабы вертикальных осей различаются}
     \label{fig:noise_spike_count}
 \end{figure}
@@ -60,17 +62,19 @@ SD обозначает выборочное стандартное отклон
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=\textwidth]{figures/isi_rs_fs.png}
+    \includegraphics[width=\textwidth]{fig/isi_rs_fs.png}
     \caption{Распределения межспайковых интервалов режимов RS и FS при амплитудах шума $\sigma=0$, $1$ и $3$ мВ/$\sqrt{\text{мс}}$. Интервалы объединены по десяти повторам с seed от 100 до 109. Метод Эйлера--Маруямы, шаг 0,05 мс.}
     \label{fig:isi_rs_fs}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=\textwidth]{figures/isi_ib_ch.png}
+    \includegraphics[width=\textwidth]{fig/isi_ib_ch.png}
     \caption{Распределения межспайковых интервалов режимов IB и CH при амплитудах шума $\sigma=0$, $1$ и $3$ мВ/$\sqrt{\text{мс}}$. Интервалы объединены по десяти повторам с seed от 100 до 109. Метод Эйлера--Маруямы, шаг 0,05 мс.}
     \label{fig:isi_ib_ch}
 \end{figure}
+
+\subsection{Разброс времени спайков при разных амплитудах шума}
 
 Для всех режимов ненулевой шум сопровождается разбросом времени первого спайка. В RS, IB и CH его стандартное отклонение составляет $0{,}138$ мс при $\sigma=1$ и $0{,}399$ мс при $\sigma=3$; в FS --- $0{,}151$ и $0{,}412$ мс. Совпадение первых трёх режимов объясняется одинаковыми начальными условиями, коэффициентами $a$, $b$ и общей шумовой траекторией. Их параметры $c$, $d$ различаются, но влияют на состояние после первого сброса.
 
@@ -78,14 +82,14 @@ SD обозначает выборочное стандартное отклон
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=\textwidth]{figures/raster_rs_fs.png}
+    \includegraphics[width=\textwidth]{fig/raster_rs_fs.png}
     \caption{Растры спайков режимов RS и FS при амплитудах шума $\sigma=0$, $1$ и $3$ мВ/$\sqrt{\text{мс}}$. Метод Эйлера--Маруямы, шаг 0,05 мс, десять повторов с seed от 100 до 109; длительность наблюдения --- 500 мс.}
     \label{fig:raster_rs_fs}
 \end{figure}
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=\textwidth]{figures/raster_ib_ch.png}
+    \includegraphics[width=\textwidth]{fig/raster_ib_ch.png}
     \caption{Растры спайков режимов IB и CH при амплитудах шума $\sigma=0$, $1$ и $3$ мВ/$\sqrt{\text{мс}}$. Метод Эйлера--Маруямы, шаг 0,05 мс, десять повторов с seed от 100 до 109; длительность наблюдения --- 500 мс.}
     \label{fig:raster_ib_ch}
 \end{figure}
