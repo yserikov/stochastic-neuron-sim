@@ -9,3 +9,13 @@ dist/
 .pytest_cache/
 .ruff_cache/
 results/
+
+# LaTeX build artifacts for the thesis
+/docs/ИСТ - 2 курс/Thesis.aux
+/docs/ИСТ - 2 курс/Thesis.bcf
+/docs/ИСТ - 2 курс/Thesis.log
+/docs/ИСТ - 2 курс/Thesis.out
+/docs/ИСТ - 2 курс/Thesis.pdf
+/docs/ИСТ - 2 курс/Thesis.run.xml
+/docs/ИСТ - 2 курс/Thesis.toc
+/docs/ИСТ - 2 курс/fig/*-eps-converted-to.pdf
