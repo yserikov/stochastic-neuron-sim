@@ -1,8 +1,14 @@
 # stochastic-neuron-sim
 
-A Python simulator for reproducible experiments with a single Izhikevich spiking neuron under additive Brownian voltage noise. It was developed for coursework on how noise amplitude, integration step size, and numerical method affect spike counts, spike timing, and interspike intervals.
+A Python simulator for studying how noise amplitude, integration step size, and numerical method affect spiking in a single Izhikevich neuron. It uses additive Brownian voltage noise and fixed seeds for reproducible experiments.
 
 The simulator supports regular spiking (RS), intrinsically bursting (IB), chattering (CH), and fast spiking (FS). It implements deterministic Euler, Euler–Maruyama, Milstein, and stochastic Heun. With the constant diffusion coefficient used here, Milstein and Euler–Maruyama are equivalent, so the main experiment compares Euler–Maruyama with Heun.
+
+## Research use and maintenance
+
+[yserikov](https://github.com/yserikov) developed and maintains the simulator. It was used for [coursework on stochastic spiking-neuron dynamics](docs/report/chapter_3.md), which compared spike counts, spike timing, and interspike intervals across 720 simulations. The commands below reproduce the experiment, and the Results section shows the measured effects and the limits of the numerical comparison.
+
+The [research report](docs/report/conclusion.md) identifies three ways to extend the study: use more noise realizations, vary the applied current and observation time, and test finer integration and reference grids. These extensions would help assess how the findings depend on the tested conditions.
 
 ## Quick start
 
