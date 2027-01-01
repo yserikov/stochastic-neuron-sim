@@ -9,6 +9,7 @@ dist/
 .pytest_cache/
 .ruff_cache/
 results/
+/biblio/
 
 # LaTeX build artifacts for the thesis
 /docs/ИСТ - 2 курс/Thesis.aux
