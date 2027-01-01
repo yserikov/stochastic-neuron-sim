@@ -65,13 +65,13 @@ Generated files under `results/` are ignored by Git. The repository includes the
 
 ### Baseline firing patterns
 
-![Voltage traces for regular spiking, intrinsically bursting, chattering, and fast spiking](docs/report/figures/deterministic_regimes.png)
+![Voltage traces for regular spiking, intrinsically bursting, chattering, and fast spiking](docs/figures/en/deterministic_regimes.svg)
 
 The four presets reproduce distinct firing patterns under the same applied current. The traces were generated with Heun at a 0.05 ms step and zero noise.
 
 ### Effect of noise on spike counts
 
-![Mean spike count and standard deviation by firing regime and noise amplitude](docs/report/figures/noise_spike_count.png)
+![Mean spike count and standard deviation by firing regime and noise amplitude](docs/figures/en/noise_spike_count.svg)
 
 | Firing regime | σ = 0 | σ = 1 | σ = 3 |
 | --- | ---: | ---: | ---: |
@@ -84,27 +84,27 @@ Values are mean spike counts ± sample standard deviation over ten runs per sett
 
 ### Spike timing and interspike intervals
 
-![Spike rasters for regular and fast spiking across noise levels](docs/report/figures/raster_rs_fs.png)
+![Spike rasters for regular and fast spiking across noise levels](docs/figures/en/raster_rs_fs.svg)
 
-![Spike rasters for intrinsically bursting and chattering across noise levels](docs/report/figures/raster_ib_ch.png)
+![Spike rasters for intrinsically bursting and chattering across noise levels](docs/figures/en/raster_ib_ch.svg)
 
 Each raster row is one run. The dashed line marks current onset at 100 ms. In RS at σ = 1, every run still had 10 spikes, with visible changes in event timing.
 
-![Interspike interval distributions for regular and fast spiking](docs/report/figures/isi_rs_fs.png)
+![Interspike interval distributions for regular and fast spiking](docs/figures/en/isi_rs_fs.svg)
 
-![Interspike interval distributions for intrinsically bursting and chattering](docs/report/figures/isi_ib_ch.png)
+![Interspike interval distributions for intrinsically bursting and chattering](docs/figures/en/isi_ib_ch.svg)
 
 The histograms pool intervals from ten runs at each noise level using Euler–Maruyama at 0.05 ms. From σ = 0 to σ = 3, the mean interval in IB fell from 27.79 to 22.42 ms. In FS, the mean coefficient of variation of the intervals rose from 0.072 to 0.274, indicating less regular firing.
 
 ### Integration step and runtime
 
-![Spike-timing RMSE versus step size for Euler–Maruyama and Heun without noise](docs/report/figures/method_step_spike_error.png)
+![Spike-timing RMSE versus step size for Euler–Maruyama and Heun without noise](docs/figures/en/method_step_spike_error.svg)
 
 In the noise-free RS control, reducing the step from 0.2 to 0.05 ms lowered spike-timing RMSE from 3.44 to 1.13 ms with Euler–Maruyama and from 1.54 to 0.155 ms with Heun. The comparison uses a Heun reference at 0.0125 ms. The relative performance of the two methods varied across regimes and step sizes.
 
-![Solver runtime for regular and fast spiking across step sizes](docs/report/figures/runtime_rs_fs.png)
+![Solver runtime for regular and fast spiking across step sizes](docs/figures/en/runtime_rs_fs.svg)
 
-![Solver runtime for intrinsically bursting and chattering across step sizes](docs/report/figures/runtime_ib_ch.png)
+![Solver runtime for intrinsically bursting and chattering across step sizes](docs/figures/en/runtime_ib_ch.svg)
 
 For RS without noise, mean solver time increased from 3.95 to 14.78 ms with Euler–Maruyama and from 3.91 to 20.25 ms with Heun over the same step-size range. The timings are measurements from this experiment and include integration and storing states in memory.
 
